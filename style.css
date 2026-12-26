@@ -13,6 +13,8 @@ main{max-width:960px;margin:0 auto;padding:24px 16px 64px}
 .hero p{color:var(--dim);font-size:19px;margin:0 0 24px;max-width:460px}
 .badge{display:inline-block;border:1px solid var(--line);border-radius:12px;padding:10px 16px;color:var(--dim);font-size:15px}
 .hero img{width:100%;height:auto;max-width:340px;justify-self:center;border-radius:28px}
+.film{margin:0 0 48px}.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:16px}
+.film video:focus-visible{outline:2px solid var(--tape);outline-offset:3px}
 .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:8px}
 .features div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
 .features b{display:block;margin-bottom:4px}.features span{color:var(--dim);font-size:15px}
