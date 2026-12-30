@@ -1,19 +1,174 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Onset: your director on set</title><meta name="description" content="Onset turns a client brief into a shot list and storyboard, guides every take on your iPhone camera, and makes sure nothing is missed."><link rel="icon" href="assets/icon.png"><meta name="apple-itunes-app" content="app-id=6851823927"><link rel="stylesheet" href="style.css?v=2"></head><body>
-<header class="bar"><a class="wordmark" href="./"><img src="assets/icon.png" alt="">Onset</a><nav><a href="support/">Support</a><a href="privacy/">Privacy</a></nav></header>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Onset: your director on set, for iPhone</title>
+<meta name="description" content="Onset turns a client brief into a shot list and storyboard, then guides every take on your iPhone camera until nothing is missing.">
+<meta name="apple-itunes-app" content="app-id=6851823927">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/fonts/outfit-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="logo" href="./"><img src="assets/logo.svg" alt="Onset" width="118" height="32"></a>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#alone">Film yourself</a><a href="#stuck">Plan B</a><a href="#questions">Questions</a></nav>
+  <a class="btn small" href="https://apps.apple.com/app/id6851823927">Get Onset</a>
+</header>
+
 <main>
-<section class="hero"><div><h1>Your director<br><span>on set.</span></h1><p>Onset turns a client brief into a shot list and storyboard, guides every take with your iPhone camera, and checks that nothing is missed before you leave.</p><a class="get" href="https://apps.apple.com/app/id6851823927">Get Onset on the App Store</a><p class="req">For iPhone with iOS 26 or later.</p></div><img src="assets/shot-storyboard.png" width="680" height="1478" alt="A storyboard in Onset: six sketched shots of a coffee machine video, in story order"></section>
-<section class="film" aria-label="Onset film">
-<video controls playsinline preload="none" width="1920" height="1080" poster="assets/onset-film.jpg" src="assets/onset-film.mp4" aria-label="Onset launch film, 40 seconds, with sound"></video>
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>Your director<br> on set</h1>
+    <p class="lead">Onset is an iPhone camera that knows your client’s brief. It plans the shots, shows you how to frame each one, and tells you what is still missing.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6851823927">Get Onset on the App Store</a>
+    <p class="note">For iPhone with iOS 26 or later</p>
+  </div>
+  <div class="demo">
+    <figure class="sketch"><img src="assets/board/s2.webp" width="540" height="960" alt="Pencil storyboard panel: batter pours from a jug into a pan, seen from above"><figcaption>The shot you planned</figcaption></figure>
+    <div class="live">
+      <div class="cam" id="cam" data-ui data-state="find">
+        <img id="frame" src="assets/cam/m29.webp" width="600" height="1067" alt="Camera view of a black pan on a wooden counter">
+        <span class="tag">S02<i></i>T1</span>
+        <img class="mini" src="assets/board/s2.webp" alt="">
+        <span class="guide"></span>
+        <span class="cue" id="cue" role="status">Framing matches the storyboard</span>
+        <span class="take" id="take">Take 1 of 3</span>
+        <button class="rec" id="rec" type="button" aria-label="Record the shot"><i></i></button>
+        <span class="hold" id="hold">Record<br>at least 6 s</span>
+      </div>
+      <label class="slide"><span>Move the phone</span><input id="move" type="range" min="0" max="29" value="29" aria-label="Move the phone until the guide turns yellow"></label>
+    </div>
+  </div>
 </section>
-<section class="features">
-<div><b>Brief to shot list</b><span>Paste or import a brief. ChatGPT writes the plan and draws the storyboard in your own account; Onset turns them into shots you can film.</span></div>
-<div><b>Guided camera</b><span>A thin guide shows where the subject should be. Tap to focus, drag to brighten, lock onto the product.</span></div>
-<div><b>Film yourself</b><span>Front camera, with directions for the person in frame. Start with an open palm, your voice, or just by stepping in.</span></div>
-<div><b>Review every take</b><span>Length, steadiness and level are checked on the phone. Mark the best take, and see what is still missing before you leave.</span></div>
-<div><b>Plan B on the spot</b><span>No room or no light? Get alternatives that keep the shot's goal, with what each one gives up.</span></div>
-<div><b>Bring your own Hermes</b><span>Run Hermes Agent yourself? Connect it to plan without copy and paste, and ask for direction next to the camera before you roll.</span></div>
-<div><b>40 techniques</b><span>Foreground framing to rack focus, each with steps you can do on an iPhone.</span></div>
-<div><b>Save for the editor</b><span>Best takes go to Photos, one album per version, with notes for the editor.</span></div>
+
+<section class="how" id="how">
+  <div class="wrap how-grid">
+    <div class="how-head"><h2>From brief to final take</h2><p>Follow one job, a 30-second video for a non-stick pan, through the app.</p></div>
+    <div class="steps">
+      <article class="step">
+        <h3>Paste the brief</h3>
+        <p>A client document, a PDF, copied text or one rough idea. Onset keeps the client’s musts apart from everything else, so they stay in sight all day.</p>
+        <figure class="scr paper" data-ui>
+          <div class="brief"><b>Pancake pan, 30 s</b><p>Morning. A pan warms on the stove.</p><p>Batter pours in. Bubbles rise.</p><p>One flip, and it lands clean.</p><p>It slides straight onto the plate.</p><p>VO: Nothing sticks.</p><b>Must show</b><p>The pour from above</p><p>The pan comes out clean</p><p>The line, exactly as written</p></div>
+        </figure>
+      </article>
+      <article class="step">
+        <h3>Get a shot list</h3>
+        <p>Onset writes the request, ChatGPT answers in your own account, and you paste the reply back. Each shot arrives with a goal, a framing, a lens and how long to hold.</p>
+        <figure class="scr" data-ui>
+          <div class="app"><strong>Pancake pan</strong><small>0 of 6 shots recorded · 3 client musts open</small><div class="tabs"><b>Plan</b><span>Shoot</span><span>Check</span><span>Save</span></div>
+          <ul class="rows"><li><em>S01</em><div>Pan heats on the stove<small>Wide · Eye level · 5 s</small></div></li><li><em>S02</em><div>Batter pours in<small>Close-up · High angle · 6 s</small><small class="must">Client must</small></div></li><li><em>S03</em><div>Bubbles rise<small>Insert · High angle · 5 s</small></div></li><li><em>S04</em><div>Flip in the air<small>Medium · Low angle · 4 s</small></div></li><li><em>S05</em><div>Slides onto the plate<small>Close-up · Eye level · 5 s</small><small class="must">Client must</small></div></li><li><em>S06</em><div>Stack with syrup<small>Close-up · Eye level · 6 s</small><small class="must">Client must</small></div></li></ul></div>
+        </figure>
+      </article>
+      <article class="step">
+        <h3>See it before you film</h3>
+        <p>One sketch per shot, drawn by ChatGPT from the plan and your product photo. Show it to the client, or to whoever is standing in front of the camera.</p>
+        <figure class="scr" data-ui>
+          <div class="app"><strong>Pancake pan</strong><small>0 of 6 shots recorded · 3 client musts open</small><div class="tabs"><span>Plan</span><b>Shoot</b><span>Check</span><span>Save</span></div>
+          <div class="grid6"><div><img src="assets/board/s1.webp" alt="Sketch: a pan on the stove under a shelf"><i>S01</i>Pan heats on the stove</div><div><img src="assets/board/s2.webp" alt="Sketch: batter pours into the pan"><i>S02</i>Batter<br>pours in</div><div><img src="assets/board/s3.webp" alt="Sketch: bubbles in the pancake"><i>S03</i>Bubbles<br>rise</div><div><img src="assets/board/s4.webp" alt="Sketch: a pancake flips in front of a window"><i>S04</i>Flip in<br>the air</div><div><img src="assets/board/s5.webp" alt="Sketch: the pancake slides onto a plate"><i>S05</i>Slides onto the plate</div><div><img src="assets/board/s6.webp" alt="Sketch: syrup pours over a stack"><i>S06</i>Stack with syrup</div></div></div>
+        </figure>
+      </article>
+      <article class="step">
+        <h3>Film with a guide</h3>
+        <p>A thin box shows where the subject belongs. You get one instruction at a time, like “Move closer to the product”, and the box turns yellow when the framing fits.</p>
+        <figure class="scr" data-ui>
+          <div class="cam still" data-state="rec"><img src="assets/cam/p23.webp" width="600" height="1067" alt="Camera view while recording: batter pours into the pan"><span class="tag">S02<i></i>T1</span><img class="mini" src="assets/board/s2.webp" alt=""><span class="guide"></span><span class="take">0:05</span><span class="rec"><i></i></span><span class="hold">Clean<br>5 of 6 s</span></div>
+        </figure>
+      </article>
+      <article class="step">
+        <h3>Know what is missing</h3>
+        <p>After each take, Onset checks length, steadiness and level. Before you pack up, one list shows every client must and every shot that is still open.</p>
+        <figure class="scr" data-ui>
+          <div class="app"><strong>Pancake pan</strong><small>5 of 6 shots recorded · 1 client must open</small><div class="tabs"><span>Plan</span><span>Shoot</span><b>Check</b><span>Save</span></div>
+          <h4>Client musts</h4><ul class="rows"><li><s class="ok"></s><div>The pour from above<small>S02 · Best take T2</small></div></li><li><s class="ok"></s><div>The pan comes out clean<small>S05 · Best take T1</small></div></li><li><s></s><div>The line, exactly as written<small class="open">S06 · Not recorded yet</small></div></li></ul>
+          <h4>Other shots</h4><ul class="rows"><li><em>S01</em><div>Pan heats on the stove<small>Best take T1</small></div></li><li><em>S03</em><div>Bubbles rise<small>Best take T3</small></div></li><li><em>S04</em><div>Flip in the air<small>Best take T4</small></div></li></ul></div>
+        </figure>
+      </article>
+      <article class="step">
+        <h3>Hand over clean files</h3>
+        <p>Your best takes land in Photos as one album, in story order, with file names an editor can read. A shoot report explains every change you made on the day.</p>
+        <figure class="scr" data-ui>
+          <div class="app"><strong>Save to Photos</strong><small>One album, in story order</small><h4>File names</h4><ul class="rows files"><li>01_S01_Allshots_T1.mov</li><li>02_S02_Allshots_T2.mov</li><li>03_S03_Allshots_T3.mov</li><li>04_S04_Allshots_T4.mov</li><li>05_S05_Allshots_T1.mov</li><li>06_S06_Allshots_T2.mov</li></ul><div class="fake">Save 6 clips to Photos</div></div>
+        </figure>
+      </article>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="alone" id="alone">
+  <div class="wrap">
+    <div class="alone-head"><h2>Nobody behind the camera</h2><p>Put the phone on a tripod and switch to the front camera. Onset talks you into place, and you never have to run back to press a button.</p></div>
+    <div class="trio">
+      <figure><img src="assets/tech/self-fixed-cam.jpg" alt="Sketch of a person walking through a room, filmed from a fixed phone"><figcaption><b>Walk through the shot</b>It waits until you are out of frame, records you crossing, and stops after you leave.</figcaption></figure>
+      <figure><img src="assets/tech/self-central-framing.jpg" alt="Sketch of a person centred in the frame, facing the camera"><figcaption><b>Talk to the camera</b>It starts once you are in place, keeps your line on screen, and stops when you finish.</figcaption></figure>
+      <figure><img src="assets/tech/self-ultra-wide.jpg" alt="Sketch of a person standing far from the phone in a wide frame"><figcaption><b>Start from across the room</b>Hold up an open palm, or say “start recording”. The Stop button always works too.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="stuck" id="stuck">
+  <div class="wrap stuck-grid">
+    <div class="ask">
+      <h2>What’s in the way?</h2>
+      <p>Tap what went wrong on set. Onset answers with other ways to reach the same goal, and says what each one costs you.</p>
+      <div class="picks" id="picks" role="group" aria-label="Problems on set">
+        <button type="button" aria-pressed="true" data-k="space">No room to step back</button><button type="button" aria-pressed="false" data-k="light">Not enough light</button><button type="button" aria-pressed="false" data-k="gear">Missing gear</button><button type="button" aria-pressed="false" data-k="talent">Talent can’t do it</button>
+      </div>
+    </div>
+    <div class="answers" id="answers" aria-live="polite">
+      <article><h3>Use the 0.5× lens</h3><p>Same framing from closer.</p><p><b>Trade-off</b> Lines bend near the edges. Keep faces and the product in the middle.</p></article>
+      <article><h3>Frame one size tighter</h3><p>Medium close-up instead of medium.</p><p><b>Trade-off</b> Shows less of the place around them.</p></article>
+      <article><h3>Shoot corner to corner</h3><p>Stand in a corner and shoot along the longest line of the room.</p><p><b>Trade-off</b> The background changes.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="tech" id="techniques">
+  <div class="wrap tech-head"><h2>40 techniques to borrow</h2><p>Each one shows the shot, where to put the phone, and the steps to do it on an iPhone.</p></div>
+  <div class="rail" tabindex="0" role="region" aria-label="Techniques, scroll sideways">
+    <figure><img loading="lazy" src="assets/tech/rack-focus.jpg" width="800" height="600" alt="Rack focus: sketch of the shot and its set-up"><figcaption>Rack focus</figcaption></figure>
+    <figure><img loading="lazy" src="assets/tech/silhouette.jpg" width="800" height="600" alt="Silhouette: sketch of the shot and its set-up"><figcaption>Silhouette</figcaption></figure>
+    <figure><img loading="lazy" src="assets/tech/foreground-framing.jpg" width="800" height="600" alt="Foreground framing: sketch of the shot and its set-up"><figcaption>Foreground framing</figcaption></figure>
+    <figure><img loading="lazy" src="assets/tech/low-angle-hero.jpg" width="800" height="600" alt="Low angle hero: sketch of the shot and its set-up"><figcaption>Low angle hero</figcaption></figure>
+    <figure><img loading="lazy" src="assets/tech/pass-through.jpg" width="800" height="600" alt="Pass-through: sketch of the shot and its set-up"><figcaption>Pass-through</figcaption></figure>
+    <figure><img loading="lazy" src="assets/tech/match-cut.jpg" width="800" height="600" alt="Match cut: sketch of two matching shots"><figcaption>Match cut</figcaption></figure>
+    <figure><img loading="lazy" src="assets/tech/over-the-shoulder.jpg" width="800" height="600" alt="Over the shoulder: sketch of the shot and its set-up"><figcaption>Over the shoulder</figcaption></figure>
+    <figure><img loading="lazy" src="assets/tech/dolly-zoom.jpg" width="800" height="600" alt="Dolly zoom: sketch of the shot and its set-up"><figcaption>Dolly zoom</figcaption></figure>
+  </div>
+</section>
+
+<section class="film wrap">
+  <h2>The 40-second film</h2>
+  <video controls playsinline preload="none" width="1920" height="1080" poster="assets/onset-film.jpg" src="assets/onset-film.mp4?v=2" aria-label="Onset launch film, 40 seconds, with sound"></video>
+</section>
+
+<section class="faq wrap" id="questions">
+  <h2>Before you download</h2>
+  <div class="qa">
+    <p><b>Do I need ChatGPT?</b> For the shot list and the storyboard, yes: Onset opens it in your own account. The camera, the guides, take checks, techniques and saving work without it.</p>
+    <p><b>What gets shared?</b> Only what the screen lists before you tap. Nothing goes to ChatGPT until you send it. <a href="privacy/">Read the privacy policy</a>.</p>
+    <p><b>Can I film on another camera?</b> Yes. Use DSLR on set: the iPhone becomes your slate and checklist while you roll on a separate camera.</p>
+    <p><b>Which iPhone does it need?</b> Any iPhone that runs iOS 26. Lenses from 0.5× to tele appear if your phone has them.</p>
+    <p><b>What does it record?</b> 4K at 30 fps, or 1080p at 30 or 60 for slow motion.</p>
+    <p><b>Where are my takes?</b> Inside Onset, until you save the best ones to Photos.</p>
+    <p><b>What if the app closes mid-shoot?</b> Open it again. If the recording can still be played, it goes back to its shot.</p>
+    <p><b>I run my own Hermes Agent.</b> Connect it in Settings. It writes plans without copy and paste, and can give direction from the camera view.</p>
+    <p><b>Does it edit the video?</b> No. It gets you complete, labelled footage, ready for the editing app you already use.</p>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap end-grid">
+    <div><h2>Go film something</h2><p>Start with the next brief in your inbox.</p><a class="btn dark" href="https://apps.apple.com/app/id6851823927">Get Onset on the App Store</a></div>
+    <img src="assets/board/s6.webp" width="540" height="960" loading="lazy" alt="Storyboard sketch of the final shot: syrup pours over a stack of pancakes">
+  </div>
 </section>
 </main>
-<footer><span>© 2026 Dear Human</span><span><a href="support/">Support</a> · <a href="privacy/">Privacy</a> · <a href="mailto:dearhuman.id@gmail.com">dearhuman.id@gmail.com</a></span></footer></body></html>
+
+<footer class="wrap"><span>© 2026 Dear Human</span><span><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="mailto:dearhuman.id@gmail.com">dearhuman.id@gmail.com</a></span></footer>
+<script src="home.js" defer></script>
+</body>
+</html>
